@@ -13,7 +13,10 @@ Known and explained; a new run that shows only these has nothing new:
 2. gitleaks 40 generic-api-key over history: sha256 digests next to a file name (golden manifests, evidence JSON, tests) plus one prose line. trufflehog 28: GitLab detector on env var names (SIV_SCHEDULE..., SIV_TEAMS_WEBHOOK_URL) and URI detector on fake credentials at *.example.invalid in tests and evidence.
 3. osv-scanner and pnpm audit: deepmerge 4.3.1 (GHSA-gcqx-w48m-w2h4), no fixed version, path @neondatabase/auth > ... > html-to-text.
 4. trivy fs on the unrendered base templates: KSV-0013 (images are __*_IMAGE_DIGEST__ placeholders, rollout pins sha256), KSV-0110 (namespace comes from the overlay), KSV-0109/01010 (PORTAL_DEVELOPMENT_BYPASS is the value `disabled`), KSV-0020/0021 on postgres and backup (pod-level runAsNonRoot is set; postgres also sets 999/999), DS-0026 (Kubernetes probes instead of HEALTHCHECK).
-Gap: kube-linter and kubescape were skipped because no rendered manifests were put in <out>/manifests; render the overlays first for a full pass.
+5. Rendered manifests (`node scripts/ci/render-dedicated-vm-manifests.mjs > <out>/manifests/dedicated-vm.synthetic.yaml`, the repo's offline synthetic values, 25 objects):
+   kube-linter 4: no-anti-affinity on siv-app (one dedicated VM, so there is no second node), siv-postgres PDB maxUnavailable 0 (single database pod, eviction blocked on purpose), pdb-unhealthy-pod-eviction-policy on both PDBs (availability setting, not security).
+   kubescape 87.9%: C-0236/0237 image signatures (no company signing setup; images are pinned by sha256 and smoke-tested), C-0207 secrets as env vars (secretKeyRef, not inline), C-0211/C-0013 seLinuxOptions, fsGroup and runAsGroup (k3s on Ubuntu has no SELinux; the image runs as 10001:10001 and runtime smoke checks it), C-0056/0018 probes on Jobs and CronJobs (not applicable), C-0076 labels.
+   trivy config on rendered: KSV-0125 (synthetic registry.invalid; real images come from the company registry), KSV-0020/0021 on postgres (999 is the postgres image user) and backup (image user 10001), KSV-0109/01010 (PORTAL_DEVELOPMENT_BYPASS=disabled).
 
 ## Traps
 - Chrome account bookmarks live in Profile 1/AccountBookmarks, not Bookmarks.
@@ -24,4 +27,4 @@ Gap: kube-linter and kubescape were skipped because no rendered manifests were p
 - `semgrep --version` prints an upgrade notice first; read the last line.
 
 ## Next
-Render the SIV overlays into <out>/manifests and run kube-linter and kubescape. Refresh scanners about monthly (gh release view, checksum, keep .prev).
+Refresh scanners about monthly (gh release view, checksum, keep .prev). Rerun the SIV static pass after code, dependency or manifest changes and compare against the baseline above.

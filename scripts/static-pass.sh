@@ -36,6 +36,8 @@ done
 if [ -d "$OUT/manifests" ]; then
   run kube-linter kube-linter lint "$OUT/manifests"
   run kubescape kubescape scan "$OUT/manifests" --format pretty-printer
+  # Rendered objects carry real image digests and namespaces; the template pass above does not.
+  run trivy-manifests trivy config --quiet "$OUT/manifests"
 elif [ -n "$(cd "$REPO" && ls compose*.y*ml docker-compose*.y*ml */compose*.y*ml 2>/dev/null)" ]; then
   echo "compose: found, not covered by kube-linter or kubescape; review by hand (privileges, cap_drop, ipc, ports, image pins)" >> "$S"
 else
