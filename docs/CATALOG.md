@@ -47,14 +47,14 @@ Status column:
 
 | Tool | Maintainer | Stars | Release | License | Use | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Semgrep](https://github.com/semgrep/semgrep) | Semgrep | 17.4k | 1.183.0 installed | LGPL-2.1 | pattern SAST, `--metrics=off` | use |
+| [Semgrep](https://github.com/semgrep/semgrep) | Semgrep | 17.4k | 1.185.0 installed | LGPL-2.1 | pattern SAST, `--metrics=off` | use |
 | [Opengrep](https://github.com/opengrep/opengrep) | consortium | 3.3k | v1.33.1, 2026-10-29 | LGPL-2.1 | open fork of Semgrep CE | know |
 | [CodeQL](https://github.com/github/codeql) | GitHub | 10.3k | bundle v2.27.3, 2026-10-20 | MIT queries, CLI own terms | dataflow for JS/TS, Python, Go, Actions | adopt next (check CLI terms for private repos) |
 | [SonarQube](https://github.com/SonarSource/sonarqube) | SonarSource | 11.1k | 26.10.0, 2026-10-12 | LGPL-3.0 | company gate (see company-standards.md) | use (company) |
 | [Bearer](https://github.com/Bearer/bearer) | Cycode | 2.8k | v2.1.3, 2026-10-28 | NOASSERTION | privacy and PII data-flow | adopt next |
 | [njsscan](https://github.com/ajinabraham/njsscan) | Ajin Abraham | 458 | 1.0.2, 2026-10-27 | LGPL-3.0 | Node.js patterns | know |
-| [Bandit](https://github.com/PyCQA/bandit) | PyCQA | 8.4k | 1.9.4, 2026-02-25 | Apache-2.0 | Python AST checks | adopt next (Python repos) |
-| [Ruff `S` rules](https://github.com/astral-sh/ruff) | Astral | 50.4k | 0.17.3, 2026-10-27 | MIT | fast Bandit rules | adopt next (Python repos) |
+| [Bandit](https://github.com/PyCQA/bandit) | PyCQA | 8.4k | 1.9.4 installed | Apache-2.0 | Python AST checks | use (Python repos, static-pass.sh) |
+| [Ruff `S` rules](https://github.com/astral-sh/ruff) | Astral | 50.4k | 0.17.5 installed | MIT | fast Bandit rules | use (Python repos, static-pass.sh) |
 | [gosec](https://github.com/securego/gosec) | securego | 9.0k | v2.30.0, 2026-10-23 | Apache-2.0 | Go SAST | adopt next (Go repos) |
 | [golangci-lint](https://github.com/golangci/golangci-lint) | golangci | 19.5k | v2.15.0, 2026-10-16 | GPL-3.0 | runs gosec in lint | adopt next (Go repos) |
 | [govulncheck](https://github.com/golang/vuln) | Go team | 532 | v1.9.0 tag | BSD-3-Clause | reachability-aware Go advisories | adopt next (Go repos) |
@@ -68,7 +68,7 @@ Status column:
 | Tool | Stars | Release | License | Use | Status |
 | --- | --- | --- | --- | --- | --- |
 | `pnpm audit` / `npm audit` | built in | | | lockfile advisories | use |
-| [osv-scanner](https://github.com/google/osv-scanner) | | 2.7.0 installed | Apache-2.0 | lockfile advisories across ecosystems | use |
+| [osv-scanner](https://github.com/google/osv-scanner) | | 2.7.1 installed | Apache-2.0 | lockfile advisories across ecosystems | use |
 | [Dependabot](https://github.com/dependabot/dependabot-core) | 5.8k | v0.402.0, 2026-10-27 | MIT | update PRs with `cooldown` | adopt next (GitHub repos) |
 | [Renovate](https://github.com/renovatebot/renovate) | 23.0k | 44.202.0, 2026-11-02 | AGPL-3.0 | update MRs on GitLab, `minimumReleaseAge` | adopt next (GitLab repos) |
 | [Snyk CLI](https://github.com/snyk/cli) | 5.7k | v1.1308.3, 2026-10-23 | NOASSERTION | SCA, container, IaC | know (account) |
@@ -83,7 +83,7 @@ Status column:
 | Tool | Stars | Release | License | Use | Status |
 | --- | --- | --- | --- | --- | --- |
 | [gitleaks](https://github.com/gitleaks/gitleaks) | | 8.30.1 installed | MIT | repo and history | use |
-| [trufflehog](https://github.com/trufflesecurity/trufflehog) | | 3.99.7 installed | AGPL-3.0 | history sweep; run with `--no-verification` on company repos so no candidate is sent to a provider | use |
+| [trufflehog](https://github.com/trufflesecurity/trufflehog) | | 3.99.9 installed | AGPL-3.0 | history sweep; run with `--no-verification` on company repos so no candidate is sent to a provider | use |
 | [detect-secrets](https://github.com/Yelp/detect-secrets) | 4.7k | v1.5.0, 2024-05-06 | Apache-2.0 | baseline-file workflow | know (stale releases) |
 | [ggshield](https://github.com/GitGuardian/ggshield) | 2.0k | v1.56.1, 2026-10-26 | MIT | needs a GitGuardian key | know |
 | [Titus](https://github.com/praetorian-inc/titus) | 761 | v1.2.11, 2026-10-08 | Apache-2.0 | Nosey Parker successor | know |
@@ -94,7 +94,7 @@ Status column:
 | Tool | Stars | Release | License | Use | Status |
 | --- | --- | --- | --- | --- | --- |
 | [kube-linter](https://github.com/stackrox/kube-linter) | | 0.8.3 installed | Apache-2.0 | rendered manifests | use |
-| [kubescape](https://github.com/kubescape/kubescape) | | v4.0.17 installed | Apache-2.0 | manifests against NSA/CISA and CIS controls (file scan only) | use |
+| [kubescape](https://github.com/kubescape/kubescape) | | v4.0.21 installed | Apache-2.0 | manifests against NSA/CISA and CIS controls (file scan only) | use |
 | [Checkov](https://github.com/bridgecrewio/checkov) | 9.1k | 3.4.0, 2026-10-28 | Apache-2.0 | k8s, Helm, Dockerfile, GHA, GitLab CI | adopt next |
 | [KICS](https://github.com/Checkmarx/kics) | 2.7k | v2.2.0, 2026-09-17 | Apache-2.0 | multi-format IaC | know |
 | [Polaris](https://github.com/FairwindsOps/polaris) | 3.4k | v10.2.5, 2026-09-18 | Apache-2.0 | workload checks | know |
@@ -113,7 +113,7 @@ Status column:
 
 | Tool | Stars | Release | License | Use | Status |
 | --- | --- | --- | --- | --- | --- |
-| [Trivy](https://github.com/aquasecurity/trivy) | | 0.76.1 installed | Apache-2.0 | fs, config, image | use. Supply-chain incident 2026-03-19 (CVE-2026-33634): trivy-action tags were repointed and v0.69.4 was affected. Install from a release checked against its digest; pin any Action by full SHA |
+| [Trivy](https://github.com/aquasecurity/trivy) | | 0.76.2 installed | Apache-2.0 | fs, config, image | use. Supply-chain incident 2026-03-19 (CVE-2026-33634): trivy-action tags were repointed and v0.69.4 was affected. Install from a release checked against its digest; pin any Action by full SHA |
 | [hadolint](https://github.com/hadolint/hadolint) | | 2.15.1 installed | GPL-3.0 | Dockerfile lint | use |
 | [Grype](https://github.com/anchore/grype) | 13.2k | v0.121.0, 2026-10-19 | Apache-2.0 | image and SBOM scan | adopt next (second opinion to Trivy) |
 | [Syft](https://github.com/anchore/syft) | 9.8k | v1.55.0, 2026-10-19 | Apache-2.0 | SBOM | adopt next |

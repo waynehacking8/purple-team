@@ -31,7 +31,7 @@ Each file in `docs/sources/` records what was borrowed and what was dropped, wit
 
 ## Industry-standard tools
 
-Static and read-only only. Installed on this Mac (user-local, each checked against its published digest, 2026-11-02): semgrep 1.183.0, gitleaks 8.30.1, osv-scanner 2.7.0, trivy 0.76.1, hadolint 2.15.1, kube-linter 0.8.3, trufflehog 3.99.7, kubescape 4.0.17, ruff 0.17.3, bandit 1.9.4.
+Static and read-only only. Installed on this Mac (user-local, each checked against its published digest, refreshed 2026-11-16): semgrep 1.185.0, gitleaks 8.30.1, osv-scanner 2.7.1, trivy 0.76.2, hadolint 2.15.1, kube-linter 0.8.3, trufflehog 3.99.9, kubescape 4.0.21, ruff 0.17.5, bandit 1.9.4.
 
 The full list of every project, tool and standard found, with status (use, adopt next, know, skip), is `docs/CATALOG.md`. The workflow that combines them with the company practice is `docs/BEST-PRACTICE.md`; the company practice itself is `docs/sources/company-standards.md`.
 

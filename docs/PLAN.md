@@ -15,7 +15,7 @@ Goal (Wayne, 2026-11-02): a security skill for every service Wayne deploys (not 
 | S2 | Company scan method recorded: SonarQube codescan, ZAP 2.17 Plugin Ids and payloads, Nessus 10.12.6 settings, pen-test method when shared. Generic in the skill, SIV record in SIV docs | DONE: company practice in docs/sources/company-standards.md (Confluence pages read 11/02); SIV record in the SIV repo (#214); pen-test method still to be shared by the security engineer |
 | S3 | Six bookmarked repos merged, each with a stated role, borrowed/dropped recorded | DONE: notes for all six plus CodeGuard, Anthropic security-guidance and claude-security, claude-cybersecurity, SpecterOps, purple-team frameworks (docs/sources/) |
 | S4 | Skill workflow: detect stack; source/dependency/secrets review; company-rule-to-code map; read-only header/TLS/redirect/method checks on dev and prod; fix with tests or explain; Chinese Jira draft | DONE 11/02: SKILL.md (ten steps, process level), scripts/static-pass.sh, scripts/live-check.sh (GET/HEAD/OPTIONS only) |
-| S5 | Proof: predicts every item in chun.lu's two reports from code alone; read-only run on one other-stack repo; trigger evals | not started |
+| S5 | Proof: predicts every item in chun.lu's two reports from code alone; read-only run on one other-stack repo; trigger evals | DONE 11/02: docs/proof/siv-prediction-2026-11-02.md, docs/proof/other-stack-gb10-agent-2026-11-02.md, evals/trigger-eval-set.json |
 
 ## Rules
 English for work; Chinese for colleague text, posted only on 送出; no secrets; no attack tools on shared systems; reversible first; report what is left undone.
