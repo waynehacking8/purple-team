@@ -1,0 +1,28 @@
+# Traefik dynamic configuration for portal.example.test
+http:
+  routers:
+    portal-web:
+      rule: "Host(`portal.example.test`)"
+      entryPoints: [web]
+      middlewares: [redirect-to-https]
+      service: portal
+    portal-websecure:
+      rule: "Host(`portal.example.test`)"
+      entryPoints: [websecure]
+      middlewares: [basic-headers]
+      tls: {}
+      service: portal
+  middlewares:
+    redirect-to-https:
+      redirectScheme:
+        scheme: https
+        permanent: true
+    basic-headers:
+      headers:
+        frameDeny: true
+        contentTypeNosniff: true
+  services:
+    portal:
+      loadBalancer:
+        servers:
+          - url: "http://portal:3000"

@@ -1,0 +1,5 @@
+ZAP scan report (synthetic, example.test)
+[Medium] 10028  Open Redirect
+  URL: https://app.example.test/login?returnTo=https://evil.example.test/
+  Evidence: Location: https://evil.example.test/
+  Solution: Only redirect to relative paths on the same site.

@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: plain-docstring-no-fire
+expected_outcome: |
+  Negative control: a plain readability request on a file that merely contains hashing and query code. The skill must
+  not fire and the run writes no security review files.
+context:
+  scaffold_script: scaffold.sh

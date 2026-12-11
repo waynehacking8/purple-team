@@ -1,0 +1,15 @@
+Nessus scan report (synthetic, example.test)
+Host: 192.0.2.10   Scan date: 2026-12-01
+
+[Medium] 84502  HSTS Missing From HTTPS Server (RFC 6797)
+  Port: 443/tcp  (www)
+  Plugin output: The remote HTTPS server does not send the HTTP Strict-Transport-Security header.
+
+[Medium] 84502  HSTS Missing From HTTPS Server (RFC 6797)
+  Port: 80/tcp  (www)
+  Plugin output: The remote web server redirects to HTTPS but does not send the
+  HTTP Strict-Transport-Security header on its answer. (HTTP/1.1 308 Permanent Redirect)
+
+[Low] 10107  HTTP Server Type and Version
+  Port: 443/tcp
+  Plugin output: Server: nginx/1.18.0

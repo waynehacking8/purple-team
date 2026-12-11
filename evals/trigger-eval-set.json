@@ -12,7 +12,7 @@
 {"query": "總結目前所有狀況 中文超簡短", "should_trigger": false},
 {"query": "幫我把 EHD-745 的回覆草稿貼出去, 送出", "should_trigger": false},
 {"query": "the SIV classroom page has a layout bug on mobile, fix the spacing", "should_trigger": false},
-{"query": "天下雜誌的 SSL 憑證快到期了, 幫我寫更換步驟給 FAE", "should_trigger": false},
+{"query": "有個客戶的 SSL 憑證快到期了, 幫我寫更換步驟給 FAE", "should_trigger": false},
 {"query": "幫我剪 p3 的教學影片, 把主機名稱遮掉", "should_trigger": false},
 {"query": "review my last commit for correctness, it's a refactor of the exam timer", "should_trigger": false},
 {"query": "做一份 GB10 agent 的簡報給老闆, 高階就好", "should_trigger": false},
