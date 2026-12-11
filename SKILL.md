@@ -15,6 +15,7 @@ One workflow for every service: blue (find and fix), red (attacker view as knowl
 4. Anything a colleague reads (Jira, Teams, Confluence) is a Chinese draft until Wayne says 送出.
 5. Prod changes only through the service's own rollout tool, on Wayne's same-day OK, dry run first, rollback proven.
 6. Never change another team's system. Platform, host and firewall items become a Jira ask to the owner, with evidence.
+7. When a scanner fix would break a standard, follow the standard and explain the finding to the scanner owner in the draft; never ship the off-spec part to clear a rescan. Example: HSTS goes only on HTTPS answers (RFC 6797 section 7.2), never on the port 80 redirect, even when the host scan lists port 80. (2026-11-03)
 
 ## Workflow
 
